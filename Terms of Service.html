@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — Diarly (Dewan Rekib)</title>
+  <meta
+    name="description"
+    content="Terms of Service for Diarly (com.aistudio.diarly.kvrnmx), developed by Dewan Rekib."
+  />
+  <style>
+    :root {
+      --bg: #faf6f0;
+      --surface: #ffffff;
+      --surface-alt: #f3ece2;
+      --text: #221c16;
+      --muted: #5c5146;
+      --accent: #7a4221;
+      --accent-soft: #f0dfd1;
+      --border: #e4d8c8;
+      --shadow: 0 8px 28px rgba(45, 28, 14, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15120f;
+        --surface: #1e1915;
+        --surface-alt: #27201a;
+        --text: #f3ebe1;
+        --muted: #c2b5a7;
+        --accent: #e09c6d;
+        --accent-soft: #36271d;
+        --border: #382e25;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+        Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: clamp(1.75rem, 3.2vw, 2.3rem);
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .meta-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .meta-value {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      color: var(--accent);
+    }
+
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    nav.toc a {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+      text-decoration: none;
+    }
+
+    nav.toc a:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    main.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    section + section {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 1.32rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      header.hero,
+      main.card {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="eyebrow">Terms of Service</span>
+      <h1>Diarly — Terms of Service</h1>
+      <p class="lead">
+        By downloading, accessing, or using the <strong>Diarly</strong> Android application, you agree
+        to be bound by these Terms of Service between you and developer <strong>Dewan Rekib</strong>.
+        Please read them carefully before using the app.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Application Name</span>
+          <span class="meta-value">Diarly</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Package Name</span>
+          <span class="meta-value"><code>com.aistudio.diarly.kvrnmx</code></span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">Dewan Rekib</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 14, 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Terms of Service sections">
+      <a href="#acceptance">1. Acceptance</a>
+      <a href="#accounts-drive">2. Accounts &amp; Google Drive</a>
+      <a href="#ownership">3. Content Ownership</a>
+      <a href="#security">4. Security &amp; Backups</a>
+      <a href="#ads">5. Advertising</a>
+      <a href="#acceptable-use">6. Acceptable Use</a>
+      <a href="#disclaimers">7. Disclaimers &amp; Liability</a>
+      <a href="#termination">8. Termination</a>
+      <a href="#contact">9. Contact</a>
+    </nav>
+
+    <main class="card">
+      <section id="acceptance">
+        <h2>1. Acceptance of Terms</h2>
+        <p>
+          These Terms of Service govern your use of <strong>Diarly</strong>
+          (<code>com.aistudio.diarly.kvrnmx</code>), provided by <strong>Dewan Rekib</strong>. If you do
+          not agree to these terms, please do not install or use the application.
+        </p>
+        <p>
+          Your use of Diarly is also subject to our
+          <a href="./privacy-policy.html">Privacy Policy</a> and
+          <a href="./account-deletion.html">Account &amp; Data Deletion Policy</a>.
+        </p>
+      </section>
+
+      <section id="accounts-drive">
+        <h2>2. Google Sign-In &amp; Personal Google Drive Storage</h2>
+        <ul>
+          <li>
+            <strong>Google Account Requirement:</strong> Diarly uses Google Sign-In and the Google Drive
+            API (<code>drive.file</code> scope) to authenticate you and synchronize your diary files into
+            a dedicated folder in your own Google Drive (<strong>Diarly - My Private Diary</strong>).
+          </li>
+          <li>
+            <strong>Third-Party Terms:</strong> Use of Google Sign-In and Google Drive is subject to
+            Google's Terms of Service and Google Drive storage limits associated with your Google
+            account. Dewan Rekib is not responsible for Google account suspension, Drive storage
+            quotas, or Google service outages.
+          </li>
+          <li>
+            <strong>Offline Sync:</strong> Diarly maintains a local cache on your device so you can write
+            offline; changes synchronize to your Google Drive when network connectivity is available and
+            Drive authorization is active.
+          </li>
+        </ul>
+      </section>
+
+      <section id="ownership">
+        <h2>3. User Content Ownership &amp; License</h2>
+        <ul>
+          <li>
+            <strong>You Own Your Memories:</strong> You retain 100% ownership and intellectual property
+            rights over all diary entries, titles, tags, photographs, and exported PDF keepsake books
+            you create or import in Diarly.
+          </li>
+          <li>
+            <strong>No Developer Claim:</strong> Dewan Rekib claims no ownership over your personal
+            content and does not collect, sell, publish, or train models on your diary entries or photos.
+          </li>
+          <li>
+            <strong>App Intellectual Property:</strong> The Diarly software, user interface design,
+            artwork, and branding remain the property of Dewan Rekib and applicable licensors. You are
+            granted a personal, non-exclusive, non-transferable, revocable license to use the app for
+            personal journaling.
+          </li>
+        </ul>
+      </section>
+
+      <section id="security">
+        <h2>4. Device Security, PIN Lock &amp; Responsibility</h2>
+        <ul>
+          <li>
+            <strong>Your Credentials:</strong> You are responsible for maintaining the security of your
+            device, your Google account credentials, and any optional Diarly PIN or biometric lock you
+            enable.
+          </li>
+          <li>
+            <strong>PIN Recovery:</strong> If you forget your local Diarly PIN, you may reset it by
+            re-authenticating with the Google account bound to that diary.
+          </li>
+          <li>
+            <strong>Data Loss Prevention:</strong> While Diarly is engineered to keep local and Google
+            Drive data synchronized, you are responsible for maintaining access to your Google account
+            and not deleting the <strong>Diarly - My Private Diary</strong> folder unless you intend to
+            remove your cloud diary data.
+          </li>
+        </ul>
+      </section>
+
+      <section id="ads">
+        <h2>5. Advertising (Google AdMob)</h2>
+        <p>
+          Diarly is offered free of charge and displays banner advertisements on the Home Dashboard
+          through <strong>Google AdMob</strong>. By using Diarly, you agree to the display of such
+          advertisements and acknowledge that Google AdMob operates under Google's terms and privacy
+          policies. Dewan Rekib does not endorse third-party products or services advertised through
+          AdMob banners.
+        </p>
+      </section>
+
+      <section id="acceptable-use">
+        <h2>6. Acceptable Use Restrictions</h2>
+        <p>When using Diarly, you agree not to:</p>
+        <ul>
+          <li>
+            Reverse engineer, decompile, disassemble, or attempt to bypass security, OAuth, or
+            advertising controls in the application except as permitted by applicable law.
+          </li>
+          <li>
+            Use the application to violate any applicable laws, infringe third-party rights, or disrupt
+            Google APIs or advertising networks.
+          </li>
+          <li>
+            Redistribute, repackage, or commercially resell Diarly without prior written permission from
+            Dewan Rekib.
+          </li>
+        </ul>
+      </section>
+
+      <section id="disclaimers">
+        <h2>7. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+        <p>
+          Diarly is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis
+          without warranties of any kind, whether express or implied, including implied warranties of
+          merchantability, fitness for a particular purpose, uninterrupted availability, or error-free
+          operation.
+        </p>
+        <p>
+          To the maximum extent permitted by applicable law, <strong>Dewan Rekib</strong> shall not be
+          liable for any indirect, incidental, special, consequential, or punitive damages, or any loss
+          of data, loss of memories, or device/cloud synchronization failures arising out of or
+          relating to your use of or inability to use Diarly.
+        </p>
+      </section>
+
+      <section id="termination">
+        <h2>8. Updates, Modifications &amp; Termination</h2>
+        <ul>
+          <li>
+            <strong>App &amp; Terms Updates:</strong> Dewan Rekib may update Diarly or revise these
+            Terms of Service from time to time. Continued use of the app after updated terms are posted
+            constitutes acceptance of the revised terms.
+          </li>
+          <li>
+            <strong>Stopping Use &amp; Deletion:</strong> You may stop using Diarly at any time by
+            signing out, uninstalling the app, deleting your Google Drive folder, or requesting account
+            deletion as described on our
+            <a href="./account-deletion.html">Account &amp; Data Deletion</a> page.
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>9. Contact Information</h2>
+        <p>
+          If you have any questions about these Terms of Service or <strong>Diarly</strong>, please
+          contact the developer:
+        </p>
+        <ul>
+          <li><strong>Developer:</strong> Dewan Rekib</li>
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:raahmed7086@gmail.com">raahmed7086@gmail.com</a>
+          </li>
+          <li><strong>Package Name:</strong> <code>com.aistudio.diarly.kvrnmx</code></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Dewan Rekib &middot; Diarly (<code>com.aistudio.diarly.kvrnmx</code>) &middot;
+      <a href="./privacy-policy.html">Privacy Policy</a> &middot;
+      <a href="./account-deletion.html">Account Deletion</a>
+    </footer>
+  </div>
+</body>
+</html>
